@@ -1,0 +1,48 @@
+body{
+    background-image: url(/assets/img/fondo-insumos.jpg);
+    background-repeat: repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+h1{
+    color:antiquewhite;
+    font-size: larger;
+    font-family: Georgia;
+    justify-content: center;
+    align-content: center;
+    margin: 40px;
+    border: 3px solid;
+    padding: 30px;
+}
+
+h2{
+    color: blue;
+    font-size: large;
+    font-family: Georgia;
+    justify-content: center;
+    align-content: center;
+    margin: 40px;
+    border: 3px solid;
+    padding: 15px;
+}
+
+.container{
+    color: black;
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    border: 3px solid;
+    padding: 10px;
+}
+
+.img-fluid{
+    border-radius: 20px;
+    margin: 20px;
+    width: 200px;
+    height: auto;
+}
+footer{
+    color: blue;
+}
+
+
