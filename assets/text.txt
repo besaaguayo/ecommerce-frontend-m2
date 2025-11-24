@@ -1,0 +1,105 @@
+<!-- 
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">MENU</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Insumos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Curaciones</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Menu escondido
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Medicamentos</a></li>
+            <li><a class="dropdown-item" href="#">Curaciones</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Neurobionta</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Guia</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<h1> PAGINA DE VENTA DE INSUMOS MÉDICOS </h1>
+<h2> Lo que necesitas para atender al enfermo en tu casa </h2>
+
+<div class="container">
+    <article> Lorem ipsum dolor sit, amet consectetur adipisicing elit. A dolores neque quia corporis eligendi. Autem officia ab sunt tempora vitae consequatur, quisquam atque ipsum adipisci, facilis, assumenda delectus distinctio voluptatum! </article>
+</div>
+
+<h2 class="text-center"> TABLA GUANTES</h2>
+<table class="table table-success table-striped">
+  <thead>
+    <tr>
+      <th scope="col">Talla </th>
+      <th scope="col">Guante quirúrgico</th>
+      <th scope="col">Guante nitrilo</th>
+      <th scope="col">Guante esteril</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">1</th>
+      <td>Marca 1</td>
+      <td>Marca 1</td>
+      <td>Marca 1</td>
+    </tr>
+    <tr>
+      <th scope="row">2</th>
+      <td>3M </td>
+      <td>3M</td>
+      <td>3M</td>
+    </tr>
+    <tr>
+      <th scope="row">3</th>
+      <td>Marca alternativa</td>
+      <td>Marca alternativa</td>
+      <td>Marca alternativa</td>
+    </tr>
+</table>
+
+<img src="assets/img/insumos.jpg" class="img-fluid" alt="imagenReferencia">
+
+<div class="container">
+  <div class="row">
+    <div class="col">
+      <div class="card border-0">
+        <img src="assets/img/media-luna.jpeg" class="card-img-top" alt="...">
+        <div class="card-body">
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+        <a href="#" class="btn btn-primary">Go somewhere</a>
+      </div>
+      </div>
+      </div>
+      <div class="col">
+      <div class="card border-0">
+        <img src="assets/img/media-luna.jpeg" class="card-img-top" alt="...">
+        <div class="card-body">
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+        <a href="#" class="btn btn-primary">Go somewhere</a>
+      </div>
+      </div>
+      </div>
+    </div>
+    </div>
+    </div>
+  </div>
+</div>
